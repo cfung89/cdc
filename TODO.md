@@ -1,0 +1,40 @@
+# Specification
+
+- [ ] CLI
+  - [ ] `PUSH`
+  - [ ] `POP`
+  - [ ] `ADD`
+  - [ ] `SUB`
+  - [ ] `MUL`
+  - [ ] `DIV`
+  - [ ] `DELETE`
+  - Run tests from CLI
+- Canonical form outputs: `RVAL +- jIMAG`
+- Numbers
+  - [ ] Real
+  - [ ] Complex
+- Errors
+  - [ ] Stack underflow
+  - [ ] Division by zero
+  - [ ] Invalid token
+- Tests
+  - [ ] T-PUSH-REAL1
+  - [ ] T-PUSH-CPLX1
+  - [ ] T-PUSH-CPLX2
+  - [ ] T-POP-ERR1
+  - [ ] T-ADD-REAL1
+  - [ ] T-ADD-CPLX1
+  - [ ] T-ADD-ERR1
+  - [ ] T-SUB-REAL1
+  - [ ] T-SUB-CPLX1
+  - [ ] T-SUB-ERR1
+  - [ ] T-MUL-REAL1
+  - [ ] T-MUL-CPLX1
+  - [ ] T-MUL-ERR1
+  - [ ] T-DIV-REAL1
+  - [ ] T-DIV-CPLX1
+  - [ ] T-DIV-ERR1
+  - [ ] T-DIV-ERR2
+  - [ ] T-DEL-REAL1
+  - [ ] T-DEL-CPLX1
+  - [ ] T-DEL-ERR1
