@@ -1,7 +1,18 @@
 import re, sys, cmath
 from enum import Enum
 
+
+class CDCError(Exception):
+    pass
+
+
+class StackUnderflowError(CDCError):
+    def __init__(self) -> None:
+        super().__init__("stack underflow")
+
+
 KEYWORDS = {"push", "pop"}
+
 
 def normalize(s: str):
     n = ""
@@ -14,6 +25,7 @@ def normalize(s: str):
             n += i
     n = re.sub(r"j(\d*\.?\d*)", r"\1j", n)
     return n
+
 
 def interpret() -> list[complex]:
     equation = sys.argv[1:]
@@ -35,6 +47,8 @@ def interpret() -> list[complex]:
                     i += 1
                 stack.append(complex(normalize(num)))
             case "pop":
+                if len(stack) <= 0:
+                    raise StackUnderflowError()
                 result.append(stack.pop())
             case _:
                 pass
@@ -51,6 +65,10 @@ def print_num(num: complex):
 
 
 def main():
-    result = interpret()
+    try:
+        result = interpret()
+    except CDCError as e:
+        print(f"Error: {str(e)}", file=sys.stderr)
+        exit(1)
     for num in result:
         print_num(num)
