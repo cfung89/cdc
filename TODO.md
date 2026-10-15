@@ -1,18 +1,5 @@
 # Specification
 
-- [ ] CLI
-  - [ ] `PUSH`
-  - [ ] `POP`
-  - [ ] `ADD`
-  - [ ] `SUB`
-  - [ ] `MUL`
-  - [ ] `DIV`
-  - [ ] `DELETE`
-  - Run tests from CLI
-- Canonical form outputs: `RVAL +- jIMAG`
-- Numbers
-  - [ ] Real
-  - [ ] Complex
 - Errors
   - [ ] Stack underflow
   - [ ] Division by zero
