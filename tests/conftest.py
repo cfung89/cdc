@@ -1,4 +1,4 @@
-import shlex, subprocess
+import subprocess
 from typing import Callable
 
 import pytest
@@ -18,8 +18,6 @@ class Result:
 @pytest.fixture
 def cli() -> Callable[[str], Result]:
     def _call(inp: str) -> Result:
-        return Result(
-            subprocess.run(["cdc"] + shlex.split(inp), capture_output=True, text=True)
-        )
+        return Result(subprocess.run(["cdc", inp], capture_output=True, text=True))
 
     return _call
