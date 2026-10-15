@@ -16,7 +16,7 @@ class InvalidTokenError(CDCError):
         super().__init__("invalid token")
 
 
-KEYWORDS = {"push", "pop"}
+KEYWORDS = {"push", "pop", "add"}
 
 
 def normalize(s: str):
@@ -59,6 +59,10 @@ def interpret() -> list[complex]:
                 if len(stack) <= 0:
                     raise StackUnderflowError()
                 result.append(stack.pop())
+            case "add":
+                a = stack.pop()
+                b = stack.pop()
+                stack.append(complex(a.real + b.real, 0))
             case _:
                 raise InvalidTokenError()
 
