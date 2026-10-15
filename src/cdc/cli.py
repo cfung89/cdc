@@ -4,8 +4,16 @@ from enum import Enum
 KEYWORDS = {"push", "pop"}
 
 def normalize(s: str):
-    n = re.sub(r"[jJ](\d*\.?\d*)", r"\1j", s)
-    return n.strip().lower()
+    n = ""
+    for i in s:
+        if i.isspace():
+            continue
+        if i.isalpha():
+            n += i.lower()
+        else:
+            n += i
+    n = re.sub(r"j(\d*\.?\d*)", r"\1j", n)
+    return n
 
 def interpret() -> list[complex]:
     equation = sys.argv[1:]
@@ -22,10 +30,10 @@ def interpret() -> list[complex]:
         match cmd:
             case "push":
                 num = ""
-                while i < n and normalize(equation[i]) not in KEYWORDS:
-                    num += normalize(equation[i])
+                while i < n and equation[i] not in KEYWORDS:
+                    num += equation[i]
                     i += 1
-                stack.append(complex(num))
+                stack.append(complex(normalize(num)))
             case "pop":
                 result.append(stack.pop())
             case _:
