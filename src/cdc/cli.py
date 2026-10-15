@@ -11,6 +11,11 @@ class StackUnderflowError(CDCError):
         super().__init__("stack underflow")
 
 
+class InvalidTokenError(CDCError):
+    def __init__(self) -> None:
+        super().__init__("invalid token")
+
+
 KEYWORDS = {"push", "pop"}
 
 
@@ -45,7 +50,11 @@ def interpret() -> list[complex]:
                 while i < n and equation[i] not in KEYWORDS:
                     num += equation[i]
                     i += 1
-                stack.append(complex(normalize(num)))
+                try:
+                    val = complex(normalize(num))
+                except ValueError:
+                    raise InvalidTokenError()
+                stack.append(val)
             case "pop":
                 if len(stack) <= 0:
                     raise StackUnderflowError()
