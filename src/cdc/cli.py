@@ -60,7 +60,7 @@ def interpret() -> list[complex]:
                     raise StackUnderflowError()
                 result.append(stack.pop())
             case _:
-                pass
+                raise InvalidTokenError()
 
     return result
 
