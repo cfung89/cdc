@@ -18,7 +18,7 @@
   - [ ] Division by zero
   - [ ] Invalid token
 - Tests
-  - [ ] T-PUSH-REAL1
+  - [X] T-PUSH-REAL1
   - [ ] T-PUSH-CPLX1
   - [ ] T-PUSH-CPLX2
   - [ ] T-POP-ERR1
