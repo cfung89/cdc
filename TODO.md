@@ -8,7 +8,9 @@
   - [X] T-PUSH-REAL1
   - [X] T-PUSH-CPLX1
   - [X] T-PUSH-CPLX2
-  - [ ] T-POP-ERR1
+  - [X] T-POP-ERR1
+  - [X] T-KW-ERR1
+  - [X] T-KW-ERR2
   - [ ] T-ADD-REAL1
   - [ ] T-ADD-CPLX1
   - [ ] T-ADD-ERR1
