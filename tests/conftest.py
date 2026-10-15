@@ -15,6 +15,9 @@ class Result:
         return f"\nResult of `{self.input}`:\n    - stdout: '{self.stdout}'\n    - stderr: '{self.stderr}'\n    - Exit code: {self.exit_code}"
 
 
+CLI = Callable[[str], Result]
+
+
 @pytest.fixture
 def cli() -> Callable[[str], Result]:
     def _call(inp: str) -> Result:

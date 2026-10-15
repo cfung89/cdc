@@ -1,8 +1,6 @@
 from typing import Callable
 
-from tests.conftest import Result
-
-CLI = Callable[[str], Result]
+from tests.conftest import Result, CLI
 
 def test_push_real1(cli: CLI):
     res = cli("push 5 pop")

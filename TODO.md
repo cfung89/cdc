@@ -7,7 +7,7 @@
 - Tests
   - [X] T-PUSH-REAL1
   - [X] T-PUSH-CPLX1
-  - [ ] T-PUSH-CPLX2
+  - [X] T-PUSH-CPLX2
   - [ ] T-POP-ERR1
   - [ ] T-ADD-REAL1
   - [ ] T-ADD-CPLX1
