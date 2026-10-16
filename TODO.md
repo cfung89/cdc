@@ -1,22 +1,18 @@
 # Specification
 
-- Errors
-  - [ ] Stack underflow
-  - [ ] Division by zero
-  - [ ] Invalid token
 - Tests
   - [X] T-PUSH-REAL1
   - [X] T-PUSH-CPLX1
   - [X] T-PUSH-CPLX2
   - [X] T-POP-ERR1
-  - [X] T-KW-ERR1
-  - [X] T-KW-ERR2
+  - [X] T-KW-ERR1: Push invalid number -> Invalid token error.
+  - [X] T-KW-ERR2: Push invalid command -> Invalid token error.
   - [X] T-ADD-REAL1
   - [X] T-ADD-CPLX1
   - [X] T-ADD-ERR1
-  - [ ] T-SUB-REAL1
-  - [ ] T-SUB-CPLX1
-  - [ ] T-SUB-ERR1
+  - [X] T-SUB-REAL1
+  - [X] T-SUB-CPLX1
+  - [X] T-SUB-ERR1
   - [ ] T-MUL-REAL1
   - [ ] T-MUL-CPLX1
   - [ ] T-MUL-ERR1
