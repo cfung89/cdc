@@ -66,6 +66,8 @@ def interpret() -> list[complex]:
                 b = stack.pop()
                 stack.append(a + b)
             case "sub":
+                if len(stack) < 2:
+                    raise StackUnderflowError()
                 b = stack.pop()
                 a = stack.pop()
                 stack.append(a - b)
