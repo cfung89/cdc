@@ -83,6 +83,8 @@ def interpret() -> list[complex]:
                 a = stack.pop()
                 stack.append(a * b)
             case "div":
+                if len(stack) < 2:
+                    raise StackUnderflowError()
                 b = stack.pop()
                 a = stack.pop()
                 if b == 0:
