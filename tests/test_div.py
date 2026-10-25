@@ -17,3 +17,10 @@ def test_div_cplx1(cli: CLI):
     assert res.stdout == "3 - j1"
     assert res.stderr == ""
     assert res.exit_code == 0
+
+
+def test_div_err1(cli: CLI):
+    res = cli("push 1 push 0 div")
+
+    assert res.stderr == "Error: division by zero"
+    assert res.exit_code == 1
