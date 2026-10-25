@@ -21,7 +21,7 @@ class DivisionByZeroError(CDCError):
         super().__init__("division by zero")
 
 
-KEYWORDS = {"push", "pop", "add", "sub", "mul", "div"}
+KEYWORDS = {"push", "pop", "add", "sub", "mul", "div", "delete"}
 
 
 def normalize(s: str):
@@ -90,6 +90,9 @@ def interpret() -> list[complex]:
                 if b == 0:
                     raise DivisionByZeroError()
                 stack.append(a / b)
+            case "delete":
+                if not any("j" in arg.lower() for arg in equation):
+                    stack.pop()
             case _:
                 raise InvalidTokenError()
 
