@@ -9,3 +9,11 @@ def test_div_real1(cli: CLI):
     assert res.stdout == "4 + j0"
     assert res.stderr == ""
     assert res.exit_code == 0
+
+
+def test_div_cplx1(cli: CLI):
+    res = cli("push 4+j2 push 1+j1 div pop")
+
+    assert res.stdout == "3 - j1"
+    assert res.stderr == ""
+    assert res.exit_code == 0
