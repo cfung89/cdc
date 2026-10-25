@@ -16,6 +16,11 @@ class InvalidTokenError(CDCError):
         super().__init__("invalid token")
 
 
+class DivisionByZeroError(CDCError):
+    def __init__(self) -> None:
+        super().__init__("division by zero")
+
+
 KEYWORDS = {"push", "pop", "add", "sub", "mul", "div"}
 
 
@@ -80,6 +85,8 @@ def interpret() -> list[complex]:
             case "div":
                 b = stack.pop()
                 a = stack.pop()
+                if b == 0 and not any("j" in arg.lower() for arg in equation):
+                    raise DivisionByZeroError()
                 stack.append(a / b)
             case _:
                 raise InvalidTokenError()

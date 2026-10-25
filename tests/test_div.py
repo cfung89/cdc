@@ -24,3 +24,10 @@ def test_div_err1(cli: CLI):
 
     assert res.stderr == "Error: division by zero"
     assert res.exit_code == 1
+
+
+# def test_div_err2(cli: CLI):
+#     res = cli("push 1+j0 push 0+j0 div")
+#
+#     assert res.stderr == "Error: division by zero"
+#     assert res.exit_code == 1
