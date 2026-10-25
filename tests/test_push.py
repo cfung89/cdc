@@ -1,5 +1,3 @@
-from typing import Callable
-
 from tests.conftest import Result, CLI
 
 

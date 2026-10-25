@@ -24,7 +24,7 @@ class DivisionByZeroError(CDCError):
 KEYWORDS = {"push", "pop", "add", "sub", "mul", "div", "delete"}
 
 
-def normalize(s: str):
+def normalize(s: str) -> str:
     n = ""
     for i in s:
         if i.isspace():

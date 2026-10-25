@@ -13,13 +13,14 @@
   - [X] T-SUB-REAL1
   - [X] T-SUB-CPLX1
   - [X] T-SUB-ERR1
-  - [ ] T-MUL-REAL1
-  - [ ] T-MUL-CPLX1
-  - [ ] T-MUL-ERR1
-  - [ ] T-DIV-REAL1
-  - [ ] T-DIV-CPLX1
-  - [ ] T-DIV-ERR1
-  - [ ] T-DIV-ERR2
-  - [ ] T-DEL-REAL1
-  - [ ] T-DEL-CPLX1
-  - [ ] T-DEL-ERR1
+  - [X] T-MUL-REAL1
+  - [X] T-MUL-CPLX1
+  - [X] T-MUL-ERR1
+  - [X] T-DIV-REAL1
+  - [X] T-DIV-CPLX1
+  - [X] T-DIV-ERR1
+  - [X] T-DIV-ERR2
+  - [X] T-DIV-ERR3: Delete with no numbers in the stack -> Stack underflow error.
+  - [X] T-DEL-REAL1
+  - [X] T-DEL-CPLX1
+  - [X] T-DEL-ERR1
