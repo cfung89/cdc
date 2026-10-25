@@ -17,3 +17,10 @@ def test_mul_cplx1(cli: CLI):
     assert res.stdout == "11 + j2"
     assert res.stderr == ""
     assert res.exit_code == 0
+
+
+def test_mul_err1(cli: CLI):
+    res = cli("mul")
+
+    assert res.stderr == "Error: stack underflow"
+    assert res.exit_code == 1
