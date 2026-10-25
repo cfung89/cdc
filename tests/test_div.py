@@ -31,3 +31,9 @@ def test_div_err2(cli: CLI):
 
     assert res.stderr == "Error: division by zero"
     assert res.exit_code == 1
+
+def test_div_err3(cli: CLI):
+    res = cli("div")
+
+    assert res.stderr == "Error: stack underflow"
+    assert res.exit_code == 1
