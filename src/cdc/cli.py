@@ -85,7 +85,7 @@ def interpret() -> list[complex]:
             case "div":
                 b = stack.pop()
                 a = stack.pop()
-                if b == 0 and not any("j" in arg.lower() for arg in equation):
+                if b == 0:
                     raise DivisionByZeroError()
                 stack.append(a / b)
             case _:
