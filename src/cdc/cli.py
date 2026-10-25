@@ -91,8 +91,7 @@ def interpret() -> list[complex]:
                     raise DivisionByZeroError()
                 stack.append(a / b)
             case "delete":
-                if not any("j" in arg.lower() for arg in equation):
-                    stack.pop()
+                stack.pop()
             case _:
                 raise InvalidTokenError()
 
