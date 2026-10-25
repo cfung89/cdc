@@ -18,6 +18,7 @@ def test_sub_cplx1(cli: CLI):
     assert res.stderr == ""
     assert res.exit_code == 0
 
+
 def test_sub_err1(cli: CLI):
     res = cli("sub")
 

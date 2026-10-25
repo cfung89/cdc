@@ -9,3 +9,11 @@ def test_mul_real1(cli: CLI):
     assert res.stdout == "-6 + j0"
     assert res.stderr == ""
     assert res.exit_code == 0
+
+
+def test_mul_cplx1(cli: CLI):
+    res = cli("push 1+j2 push 3-j4 mul pop")
+
+    assert res.stdout == "11 + j2"
+    assert res.stderr == ""
+    assert res.exit_code == 0
