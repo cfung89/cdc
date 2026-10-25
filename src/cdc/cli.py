@@ -74,7 +74,7 @@ def interpret() -> list[complex]:
             case "mul":
                 b = stack.pop()
                 a = stack.pop()
-                stack.append(complex(a.real * b.real, 0))
+                stack.append(a * b)
             case _:
                 raise InvalidTokenError()
 
