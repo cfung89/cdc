@@ -91,6 +91,8 @@ def interpret() -> list[complex]:
                     raise DivisionByZeroError()
                 stack.append(a / b)
             case "delete":
+                if len(stack) < 1:
+                    raise StackUnderflowError()
                 stack.pop()
             case _:
                 raise InvalidTokenError()
